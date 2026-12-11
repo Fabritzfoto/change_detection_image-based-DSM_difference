@@ -1,0 +1,26 @@
+{
+  "name": "Mein Backbuch",
+  "short_name": "Backbuch",
+  "description": "Deine persönliche Backstube – Rezepte, Backform-Umrechner, Back-Chronik, Einkaufsliste & Google-Drive-Sync.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1E1814",
+  "theme_color": "#261F1B",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
